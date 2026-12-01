@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Langue par défaut : français -->
+<resources>
+
+    <!-- Donnée fixe (non traduite) : lien du guide PDF (à remplacer par votre lien Google Drive) -->
+    <string name="url_manuel" translatable="false">https://drive.google.com/file/d/REMPLACER_PAR_ID_DU_FICHIER/view</string>
+
+    <!-- Login et création de compte -->
+    <string name="app_name">ClubManager</string>
+    <string name="slogan">La vie de votre club, au même endroit</string>
+    <string name="titre_connexion">Connexion</string>
+    <string name="sous_titre_connexion">Connectez-vous pour continuer</string>
+    <string name="titre_creer_compte">Créer un compte</string>
+    <string name="sous_titre_creer_compte">Rejoignez le club en quelques secondes</string>
+    <string name="hint_nom">Nom et prénom</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="hint_mot_de_passe">Mot de passe</string>
+    <string name="hint_telephone">Téléphone (8 chiffres)</string>
+    <string name="bn_connecter">Se connecter</string>
+    <string name="bn_creer_compte">Créer mon compte</string>
+    <string name="lien_creer_compte">Pas encore de compte ? Créer un compte</string>
+    <string name="lien_se_connecter">Déjà membre ? Se connecter</string>
+    <string name="comptes_demo_titre">Comptes de démonstration : touchez pour remplir</string>
+    <string name="chip_admin">Responsable</string>
+    <string name="chip_membre">Membre</string>
+    <string name="msg_champs_vides">Veuillez remplir tous les champs obligatoires</string>
+    <string name="msg_auth_echouee">E-mail ou mot de passe incorrect</string>
+    <string name="msg_bienvenue">Bienvenue</string>
+    <string name="msg_email_invalide">Adresse e-mail invalide</string>
+    <string name="msg_telephone_invalide">Le téléphone doit contenir 8 chiffres</string>
+    <string name="msg_mdp_court">Le mot de passe doit contenir au moins 4 caractères</string>
+    <string name="msg_email_existe">Un compte existe déjà avec cette adresse e-mail</string>
+    <string name="msg_compte_cree">Compte créé ! Bienvenue au club.</string>
+
+    <!-- Espace membre -->
+    <string name="bonjour">Bonjour</string>
+    <string name="astuce_photo">Touchez la photo pour la changer</string>
+    <string name="desc_photo">Photo de profil</string>
+    <string name="onglet_evenements">Événements</string>
+    <string name="onglet_inscriptions">Mes inscriptions (%1$d)</string>
+    <string name="consigne_evenements">Touchez un événement pour voir le détail et vous inscrire</string>
+    <string name="consigne_inscriptions">Touchez une inscription pour voir l\'événement ou l\'annuler</string>
+    <string name="liste_vide_membre">Rien à afficher pour le moment</string>
+    <string name="places_restantes">%1$d places restantes</string>
+    <string name="complet">Complet</string>
+    <string name="msg_complet">Désolé, cet événement est complet</string>
+    <string name="msg_inscription_ok">Inscription envoyée :</string>
+    <string name="msg_inscription_annulee">Inscription annulée</string>
+    <string name="msg_aucune_modification">Aucune modification</string>
+    <string name="msg_photo_ok">Photo de profil enregistrée</string>
+    <string name="desc_deconnexion">Déconnexion</string>
+    <string name="desc_retour">Retour</string>
+    <string name="bn_manuel">Guide d\'utilisation (PDF)</string>
+
+    <!-- Détail d'un événement -->
+    <string name="titre_detail">Détail de l\'événement</string>
+    <string name="titre_informations">Informations</string>
+    <string name="titre_description">À propos</string>
+    <string name="titre_mon_inscription">Mon inscription</string>
+    <string name="titre_actions">Actions</string>
+    <string name="places_prises">%1$d places prises sur %2$d</string>
+    <string name="message_attente">Le responsable doit encore valider votre inscription.</string>
+    <string name="message_confirmee">Votre place est réservée. À bientôt !</string>
+    <string name="message_refusee">Votre inscription n\'a pas été retenue.</string>
+    <string name="bn_inscrire">S\'inscrire à l\'événement</string>
+    <string name="bn_annuler_inscription">Annuler mon inscription</string>
+    <string name="bn_appeler_responsable">Appeler le responsable</string>
+    <string name="bn_sms_responsable">SMS au responsable</string>
+    <string name="bn_agenda">Ajouter à l\'agenda</string>
+    <string name="bn_itineraire">Itinéraire</string>
+    <string name="bn_inviter">Inviter un ami</string>
+    <string name="bn_partager">Partager</string>
+    <string name="sms_texte">Bonjour, j\'ai une question. Membre :</string>
+    <string name="sms_invitation">Salut %1$s ! %2$s t\'invite à un événement du club :</string>
+    <string name="signature_partage">Inscris-toi sur l\'application ClubManager !</string>
+
+    <!-- Espace responsable -->
+    <string name="titre_responsable">Espace responsable</string>
+    <string name="stat_membres">Membres</string>
+    <string name="stat_evenements">Événements</string>
+    <string name="stat_attente">En attente</string>
+    <string name="bn_mode_inscriptions">Inscriptions</string>
+    <string name="bn_mode_evenements">Événements</string>
+    <string name="titre_liste_inscriptions">Touchez : changer le statut  |  Appui long : appeler le membre</string>
+    <string name="titre_liste_evenements">Touchez un événement pour le modifier ou le supprimer</string>
+    <string name="liste_vide_responsable">Aucun élément pour le moment</string>
+    <string name="bn_nouvel_evenement">Nouvel événement</string>
+    <string name="msg_reessayer">Permission demandée : acceptez puis réessayez</string>
+
+    <!-- Formulaire d'un événement -->
+    <string name="titre_nouvel_evenement">Nouvel événement</string>
+    <string name="titre_modifier_evenement">Modifier l\'événement</string>
+    <string name="sous_titre_formulaire">Les membres le verront tout de suite</string>
+    <string name="titre_quand">Quand et combien ?</string>
+    <string name="hint_titre">Titre</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_lieu">Lieu</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_heure">Heure</string>
+    <string name="hint_places">Nombre de places</string>
+    <string name="exemple_titre">Ex. Atelier robotique</string>
+    <string name="exemple_description">Ce que les membres vont faire, ce qu\'il faut apporter…</string>
+    <string name="exemple_lieu">Ex. Salle B12</string>
+    <string name="exemple_date">Choisir</string>
+    <string name="exemple_heure">Choisir</string>
+    <string name="exemple_places">Ex. 30</string>
+    <string name="bn_ajouter_evenement">Publier l\'événement</string>
+    <string name="bn_enregistrer_modifications">Enregistrer les modifications</string>
+    <string name="bn_supprimer_evenement">Supprimer l\'événement</string>
+    <string name="bn_supprimer">Supprimer</string>
+    <string name="bn_annuler">Annuler</string>
+    <string name="bn_modifier">Modifier</string>
+    <string name="titre_confirmer_suppression">Supprimer cet événement ?</string>
+    <string name="message_confirmer_suppression">L\'événement et toutes ses inscriptions seront supprimés.</string>
+    <string name="msg_evenement_ajoute">Événement publié</string>
+    <string name="msg_evenement_modifie">Événement modifié</string>
+    <string name="msg_evenement_supprime">Événement supprimé</string>
+    <string name="msg_places_invalide">Le nombre de places doit être un nombre supérieur à 0</string>
+    <string name="msg_places_insuffisantes">Il y a déjà %1$d inscrits : le nombre de places ne peut pas être plus petit</string>
+    <string name="msg_erreur">Opération échouée</string>
+    <string name="msg_action_impossible">Aucune application ne peut effectuer cette action</string>
+
+    <!-- Notifications -->
+    <string name="canal_notification">Activités du club</string>
+    <string name="notif_titre_inscription">Inscription envoyée</string>
+    <string name="notif_inscription_envoyee">en attente de confirmation du responsable</string>
+    <string name="notif_titre_statut">Mise à jour d\'inscription</string>
+
+    <!-- Mois abrégés (badge de date) -->
+    <string-array name="mois_courts">
+        <item>JAN</item>
+        <item>FÉV</item>
+        <item>MAR</item>
+        <item>AVR</item>
+        <item>MAI</item>
+        <item>JUIN</item>
+        <item>JUIL</item>
+        <item>AOÛT</item>
+        <item>SEPT</item>
+        <item>OCT</item>
+        <item>NOV</item>
+        <item>DÉC</item>
+    </string-array>
+</resources>

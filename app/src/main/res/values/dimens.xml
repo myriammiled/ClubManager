@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="marge_ecran">16dp</dimen>
+    <dimen name="marge_petite">8dp</dimen>
+    <dimen name="taille_titre">22sp</dimen>
+    <dimen name="taille_sous_titre">16sp</dimen>
+    <dimen name="taille_texte">14sp</dimen>
+    <dimen name="taille_petit">12sp</dimen>
+    <dimen name="taille_logo">96dp</dimen>
+    <dimen name="hauteur_bouton">52dp</dimen>
+</resources>

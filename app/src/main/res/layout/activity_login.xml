@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Interface 1 : Authentification (orientation portrait) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primaire"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/fond"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- En-tête orange : logo + nom + slogan -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/fond_entete"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="36dp"
+                android:paddingBottom="72dp">
+
+                <ImageView
+                    android:id="@+id/img_logo"
+                    android:layout_width="@dimen/taille_logo"
+                    android:layout_height="@dimen/taille_logo"
+                    android:background="@drawable/fond_cercle_blanc"
+                    android:contentDescription="@string/app_name"
+                    android:padding="6dp"
+                    android:src="@drawable/logo" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="@string/app_name"
+                    android:textColor="@color/blanc"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:paddingStart="24dp"
+                    android:paddingEnd="24dp"
+                    android:text="@string/slogan"
+                    android:textColor="@color/blanc_texte_secondaire"
+                    android:textSize="@dimen/taille_texte" />
+            </LinearLayout>
+
+            <!-- Carte de connexion qui chevauche l'en-tête -->
+            <LinearLayout
+                style="@style/Carte"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="-44dp"
+                android:layout_marginEnd="20dp"
+                android:elevation="4dp"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:id="@+id/txt_titre_formulaire"
+                    style="@style/TitreSection"
+                    android:text="@string/titre_connexion"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/txt_sous_titre_formulaire"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/sous_titre_connexion"
+                    android:textColor="@color/texte_secondaire"
+                    android:textSize="@dimen/taille_texte" />
+
+                <!-- Champ visible seulement en mode "Créer un compte" -->
+                <EditText
+                    android:id="@+id/txt_nom"
+                    style="@style/Champ"
+                    android:drawableStart="@drawable/ic_personne"
+                    android:hint="@string/hint_nom"
+                    android:inputType="textPersonName|textCapWords"
+                    android:visibility="gone" />
+
+                <EditText
+                    android:id="@+id/txt_email"
+                    style="@style/Champ"
+                    android:layout_marginTop="18dp"
+                    android:drawableStart="@drawable/ic_email"
+                    android:hint="@string/hint_email"
+                    android:inputType="textEmailAddress" />
+
+                <EditText
+                    android:id="@+id/txt_mot_de_passe"
+                    style="@style/Champ"
+                    android:drawableStart="@drawable/ic_lock"
+                    android:hint="@string/hint_mot_de_passe"
+                    android:inputType="textPassword" />
+
+                <!-- Champ visible seulement en mode "Créer un compte" -->
+                <EditText
+                    android:id="@+id/txt_telephone"
+                    style="@style/Champ"
+                    android:drawableStart="@drawable/ic_telephone_champ"
+                    android:hint="@string/hint_telephone"
+                    android:inputType="phone"
+                    android:maxLength="8"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/bn_connecter"
+                    style="@style/BoutonPrincipal"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/bn_connecter" />
+
+                <!-- Lien pour passer de "Connexion" à "Créer un compte" -->
+                <TextView
+                    android:id="@+id/txt_basculer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center"
+                    android:padding="6dp"
+                    android:text="@string/lien_creer_compte"
+                    android:textColor="@color/primaire"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Comptes de démonstration -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:text="@string/comptes_demo_titre"
+                android:textColor="@color/texte_secondaire"
+                android:textSize="@dimen/taille_petit" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/chip_admin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/fond_chip"
+                    android:paddingStart="16dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="8dp"
+                    android:text="@string/chip_admin"
+                    android:textColor="@color/primaire"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/chip_membre"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/fond_chip"
+                    android:paddingStart="16dp"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="16dp"
+                    android:paddingBottom="8dp"
+                    android:text="@string/chip_membre"
+                    android:textColor="@color/primaire"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cellule de la liste des inscriptions (espace responsable) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/fond_carte"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="14dp">
+
+    <!-- Avatar : initiale du membre (ViewBinder) -->
+    <TextView
+        android:id="@+id/initiale_membre"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:background="@drawable/fond_bouton_rond"
+        android:gravity="center"
+        android:textColor="@color/blanc"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/nom_membre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/texte"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/titre_inscription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/primaire"
+            android:textSize="@dimen/taille_texte" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:contentDescription="@string/hint_date"
+                android:src="@drawable/ic_heure" />
+
+            <TextView
+                android:id="@+id/date_inscription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textColor="@color/texte_secondaire"
+                android:textSize="@dimen/taille_petit" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Statut : la couleur est choisie dans le code (ViewBinder) -->
+    <TextView
+        android:id="@+id/statut_inscription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/fond_statut_attente"
+        android:paddingStart="10dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="4dp"
+        android:textColor="@color/blanc"
+        android:textSize="@dimen/taille_petit"
+        android:textStyle="bold" />
+</LinearLayout>

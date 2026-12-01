@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tuile cliquable (change de couleur quand on appuie) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/primaire_clair" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/primaire" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/blanc" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/bordure" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</selector>

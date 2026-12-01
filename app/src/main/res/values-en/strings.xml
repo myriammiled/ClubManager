@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Qualificateur de langue : anglais (values-en) -->
+<resources>
+
+    <!-- Login et création de compte -->
+    <string name="app_name">ClubManager</string>
+    <string name="slogan">Your club life, all in one place</string>
+    <string name="titre_connexion">Sign in</string>
+    <string name="sous_titre_connexion">Sign in to continue</string>
+    <string name="titre_creer_compte">Create an account</string>
+    <string name="sous_titre_creer_compte">Join the club in a few seconds</string>
+    <string name="hint_nom">Full name</string>
+    <string name="hint_email">E-mail address</string>
+    <string name="hint_mot_de_passe">Password</string>
+    <string name="hint_telephone">Phone (8 digits)</string>
+    <string name="bn_connecter">Sign in</string>
+    <string name="bn_creer_compte">Create my account</string>
+    <string name="lien_creer_compte">No account yet? Create one</string>
+    <string name="lien_se_connecter">Already a member? Sign in</string>
+    <string name="comptes_demo_titre">Demo accounts: tap to fill in</string>
+    <string name="chip_admin">Manager</string>
+    <string name="chip_membre">Member</string>
+    <string name="msg_champs_vides">Please fill in all required fields</string>
+    <string name="msg_auth_echouee">Wrong e-mail or password</string>
+    <string name="msg_bienvenue">Welcome</string>
+    <string name="msg_email_invalide">Invalid e-mail address</string>
+    <string name="msg_telephone_invalide">The phone number must have 8 digits</string>
+    <string name="msg_mdp_court">The password must have at least 4 characters</string>
+    <string name="msg_email_existe">An account already exists with this e-mail</string>
+    <string name="msg_compte_cree">Account created! Welcome to the club.</string>
+
+    <!-- Espace membre -->
+    <string name="bonjour">Hello</string>
+    <string name="astuce_photo">Tap the photo to change it</string>
+    <string name="desc_photo">Profile photo</string>
+    <string name="onglet_evenements">Events</string>
+    <string name="onglet_inscriptions">My registrations (%1$d)</string>
+    <string name="consigne_evenements">Tap an event to see the details and register</string>
+    <string name="consigne_inscriptions">Tap a registration to see the event or cancel it</string>
+    <string name="liste_vide_membre">Nothing to show for now</string>
+    <string name="places_restantes">%1$d seats left</string>
+    <string name="complet">Full</string>
+    <string name="msg_complet">Sorry, this event is full</string>
+    <string name="msg_inscription_ok">Registration sent:</string>
+    <string name="msg_inscription_annulee">Registration cancelled</string>
+    <string name="msg_aucune_modification">No changes</string>
+    <string name="msg_photo_ok">Profile photo saved</string>
+    <string name="desc_deconnexion">Log out</string>
+    <string name="desc_retour">Back</string>
+    <string name="bn_manuel">User guide (PDF)</string>
+
+    <!-- Détail d'un événement -->
+    <string name="titre_detail">Event details</string>
+    <string name="titre_informations">Information</string>
+    <string name="titre_description">About</string>
+    <string name="titre_mon_inscription">My registration</string>
+    <string name="titre_actions">Actions</string>
+    <string name="places_prises">%1$d of %2$d seats taken</string>
+    <string name="message_attente">The manager still has to confirm your registration.</string>
+    <string name="message_confirmee">Your seat is booked. See you soon!</string>
+    <string name="message_refusee">Your registration was not accepted.</string>
+    <string name="bn_inscrire">Register for this event</string>
+    <string name="bn_annuler_inscription">Cancel my registration</string>
+    <string name="bn_appeler_responsable">Call the manager</string>
+    <string name="bn_sms_responsable">SMS the manager</string>
+    <string name="bn_agenda">Add to calendar</string>
+    <string name="bn_itineraire">Directions</string>
+    <string name="bn_inviter">Invite a friend</string>
+    <string name="bn_partager">Share</string>
+    <string name="sms_texte">Hello, I have a question. Member:</string>
+    <string name="sms_invitation">Hi %1$s! %2$s invites you to a club event:</string>
+    <string name="signature_partage">Register on the ClubManager app!</string>
+
+    <!-- Espace responsable -->
+    <string name="titre_responsable">Manager area</string>
+    <string name="stat_membres">Members</string>
+    <string name="stat_evenements">Events</string>
+    <string name="stat_attente">Pending</string>
+    <string name="bn_mode_inscriptions">Registrations</string>
+    <string name="bn_mode_evenements">Events</string>
+    <string name="titre_liste_inscriptions">Tap: change status  |  Long press: call the member</string>
+    <string name="titre_liste_evenements">Tap an event to edit or delete it</string>
+    <string name="liste_vide_responsable">No items yet</string>
+    <string name="bn_nouvel_evenement">New event</string>
+    <string name="msg_reessayer">Permission requested: accept it and try again</string>
+
+    <!-- Formulaire d'un événement -->
+    <string name="titre_nouvel_evenement">New event</string>
+    <string name="titre_modifier_evenement">Edit event</string>
+    <string name="sous_titre_formulaire">Members will see it right away</string>
+    <string name="titre_quand">When and how many?</string>
+    <string name="hint_titre">Title</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_lieu">Place</string>
+    <string name="hint_date">Date</string>
+    <string name="hint_heure">Time</string>
+    <string name="hint_places">Number of seats</string>
+    <string name="exemple_titre">E.g. Robotics workshop</string>
+    <string name="exemple_description">What members will do, what to bring…</string>
+    <string name="exemple_lieu">E.g. Room B12</string>
+    <string name="exemple_date">Choose</string>
+    <string name="exemple_heure">Choose</string>
+    <string name="exemple_places">E.g. 30</string>
+    <string name="bn_ajouter_evenement">Publish the event</string>
+    <string name="bn_enregistrer_modifications">Save changes</string>
+    <string name="bn_supprimer_evenement">Delete the event</string>
+    <string name="bn_supprimer">Delete</string>
+    <string name="bn_annuler">Cancel</string>
+    <string name="bn_modifier">Edit</string>
+    <string name="titre_confirmer_suppression">Delete this event?</string>
+    <string name="message_confirmer_suppression">The event and all its registrations will be deleted.</string>
+    <string name="msg_evenement_ajoute">Event published</string>
+    <string name="msg_evenement_modifie">Event updated</string>
+    <string name="msg_evenement_supprime">Event deleted</string>
+    <string name="msg_places_invalide">The number of seats must be greater than 0</string>
+    <string name="msg_places_insuffisantes">There are already %1$d registrations: the number of seats cannot be smaller</string>
+    <string name="msg_erreur">Operation failed</string>
+    <string name="msg_action_impossible">No app can perform this action</string>
+
+    <!-- Notifications -->
+    <string name="canal_notification">Club activities</string>
+    <string name="notif_titre_inscription">Registration sent</string>
+    <string name="notif_inscription_envoyee">waiting for the manager\'s confirmation</string>
+    <string name="notif_titre_statut">Registration update</string>
+
+    <!-- Mois abrégés (badge de date) -->
+    <string-array name="mois_courts">
+        <item>JAN</item>
+        <item>FEB</item>
+        <item>MAR</item>
+        <item>APR</item>
+        <item>MAY</item>
+        <item>JUN</item>
+        <item>JUL</item>
+        <item>AUG</item>
+        <item>SEP</item>
+        <item>OCT</item>
+        <item>NOV</item>
+        <item>DEC</item>
+    </string-array>
+</resources>

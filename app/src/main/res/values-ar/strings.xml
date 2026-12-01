@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Qualificateur de langue : arabe (values-ar) -->
+<resources>
+
+    <!-- Login et création de compte -->
+    <string name="app_name">ClubManager</string>
+    <string name="slogan">حياة ناديك في مكان واحد</string>
+    <string name="titre_connexion">تسجيل الدخول</string>
+    <string name="sous_titre_connexion">سجّل الدخول للمتابعة</string>
+    <string name="titre_creer_compte">إنشاء حساب</string>
+    <string name="sous_titre_creer_compte">انضم إلى النادي في ثوان</string>
+    <string name="hint_nom">الاسم واللقب</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_mot_de_passe">كلمة المرور</string>
+    <string name="hint_telephone">الهاتف (8 أرقام)</string>
+    <string name="bn_connecter">دخول</string>
+    <string name="bn_creer_compte">إنشاء حسابي</string>
+    <string name="lien_creer_compte">ليس لديك حساب؟ أنشئ حسابا</string>
+    <string name="lien_se_connecter">عضو بالفعل؟ سجّل الدخول</string>
+    <string name="comptes_demo_titre">حسابات تجريبية: اضغط للملء</string>
+    <string name="chip_admin">المسؤول</string>
+    <string name="chip_membre">عضو</string>
+    <string name="msg_champs_vides">يرجى ملء جميع الحقول الإجبارية</string>
+    <string name="msg_auth_echouee">البريد أو كلمة المرور غير صحيحة</string>
+    <string name="msg_bienvenue">مرحبا</string>
+    <string name="msg_email_invalide">بريد إلكتروني غير صالح</string>
+    <string name="msg_telephone_invalide">يجب أن يحتوي الهاتف على 8 أرقام</string>
+    <string name="msg_mdp_court">يجب أن تحتوي كلمة المرور على 4 أحرف على الأقل</string>
+    <string name="msg_email_existe">يوجد حساب بهذا البريد الإلكتروني</string>
+    <string name="msg_compte_cree">تم إنشاء الحساب! مرحبا بك في النادي.</string>
+
+    <!-- Espace membre -->
+    <string name="bonjour">مرحبا</string>
+    <string name="astuce_photo">اضغط على الصورة لتغييرها</string>
+    <string name="desc_photo">صورة الملف الشخصي</string>
+    <string name="onglet_evenements">الأحداث</string>
+    <string name="onglet_inscriptions">تسجيلاتي (%1$d)</string>
+    <string name="consigne_evenements">اضغط على حدث لرؤية التفاصيل والتسجيل</string>
+    <string name="consigne_inscriptions">اضغط على تسجيل لرؤية الحدث أو إلغائه</string>
+    <string name="liste_vide_membre">لا شيء لعرضه حاليا</string>
+    <string name="places_restantes">%1$d مقاعد متبقية</string>
+    <string name="complet">مكتمل</string>
+    <string name="msg_complet">عذرا، هذا الحدث مكتمل</string>
+    <string name="msg_inscription_ok">تم إرسال التسجيل:</string>
+    <string name="msg_inscription_annulee">تم إلغاء التسجيل</string>
+    <string name="msg_aucune_modification">لا يوجد أي تغيير</string>
+    <string name="msg_photo_ok">تم حفظ صورة الملف الشخصي</string>
+    <string name="desc_deconnexion">خروج</string>
+    <string name="desc_retour">رجوع</string>
+    <string name="bn_manuel">دليل الاستخدام (PDF)</string>
+
+    <!-- Détail d'un événement -->
+    <string name="titre_detail">تفاصيل الحدث</string>
+    <string name="titre_informations">معلومات</string>
+    <string name="titre_description">حول الحدث</string>
+    <string name="titre_mon_inscription">تسجيلي</string>
+    <string name="titre_actions">إجراءات</string>
+    <string name="places_prises">%1$d من %2$d مقاعد محجوزة</string>
+    <string name="message_attente">يجب أن يؤكد المسؤول تسجيلك.</string>
+    <string name="message_confirmee">تم حجز مقعدك. إلى اللقاء!</string>
+    <string name="message_refusee">لم يتم قبول تسجيلك.</string>
+    <string name="bn_inscrire">التسجيل في الحدث</string>
+    <string name="bn_annuler_inscription">إلغاء تسجيلي</string>
+    <string name="bn_appeler_responsable">الاتصال بالمسؤول</string>
+    <string name="bn_sms_responsable">رسالة للمسؤول</string>
+    <string name="bn_agenda">إضافة إلى الرزنامة</string>
+    <string name="bn_itineraire">المسار</string>
+    <string name="bn_inviter">دعوة صديق</string>
+    <string name="bn_partager">مشاركة</string>
+    <string name="sms_texte">مرحبا، لدي سؤال. العضو:</string>
+    <string name="sms_invitation">مرحبا %1$s! %2$s يدعوك إلى حدث في النادي:</string>
+    <string name="signature_partage">سجّل في تطبيق ClubManager!</string>
+
+    <!-- Espace responsable -->
+    <string name="titre_responsable">فضاء المسؤول</string>
+    <string name="stat_membres">الأعضاء</string>
+    <string name="stat_evenements">الأحداث</string>
+    <string name="stat_attente">في الانتظار</string>
+    <string name="bn_mode_inscriptions">التسجيلات</string>
+    <string name="bn_mode_evenements">الأحداث</string>
+    <string name="titre_liste_inscriptions">ضغطة: تغيير الحالة  |  ضغطة طويلة: الاتصال بالعضو</string>
+    <string name="titre_liste_evenements">اضغط على حدث لتعديله أو حذفه</string>
+    <string name="liste_vide_responsable">لا توجد عناصر حاليا</string>
+    <string name="bn_nouvel_evenement">حدث جديد</string>
+    <string name="msg_reessayer">تم طلب الإذن: اقبله ثم أعد المحاولة</string>
+
+    <!-- Formulaire d'un événement -->
+    <string name="titre_nouvel_evenement">حدث جديد</string>
+    <string name="titre_modifier_evenement">تعديل الحدث</string>
+    <string name="sous_titre_formulaire">سيراه الأعضاء فورا</string>
+    <string name="titre_quand">متى وكم؟</string>
+    <string name="hint_titre">العنوان</string>
+    <string name="hint_description">الوصف</string>
+    <string name="hint_lieu">المكان</string>
+    <string name="hint_date">التاريخ</string>
+    <string name="hint_heure">الساعة</string>
+    <string name="hint_places">عدد المقاعد</string>
+    <string name="exemple_titre">مثال: ورشة روبوتيك</string>
+    <string name="exemple_description">ماذا سيفعل الأعضاء وماذا يحضرون…</string>
+    <string name="exemple_lieu">مثال: قاعة B12</string>
+    <string name="exemple_date">اختر</string>
+    <string name="exemple_heure">اختر</string>
+    <string name="exemple_places">مثال: 30</string>
+    <string name="bn_ajouter_evenement">نشر الحدث</string>
+    <string name="bn_enregistrer_modifications">حفظ التعديلات</string>
+    <string name="bn_supprimer_evenement">حذف الحدث</string>
+    <string name="bn_supprimer">حذف</string>
+    <string name="bn_annuler">إلغاء</string>
+    <string name="bn_modifier">تعديل</string>
+    <string name="titre_confirmer_suppression">حذف هذا الحدث؟</string>
+    <string name="message_confirmer_suppression">سيتم حذف الحدث وكل تسجيلاته.</string>
+    <string name="msg_evenement_ajoute">تم نشر الحدث</string>
+    <string name="msg_evenement_modifie">تم تعديل الحدث</string>
+    <string name="msg_evenement_supprime">تم حذف الحدث</string>
+    <string name="msg_places_invalide">يجب أن يكون عدد المقاعد أكبر من 0</string>
+    <string name="msg_places_insuffisantes">يوجد %1$d مسجلين: لا يمكن أن يكون عدد المقاعد أصغر</string>
+    <string name="msg_erreur">فشلت العملية</string>
+    <string name="msg_action_impossible">لا يوجد تطبيق يمكنه القيام بهذه العملية</string>
+
+    <!-- Notifications -->
+    <string name="canal_notification">أنشطة النادي</string>
+    <string name="notif_titre_inscription">تم إرسال التسجيل</string>
+    <string name="notif_inscription_envoyee">في انتظار تأكيد المسؤول</string>
+    <string name="notif_titre_statut">تحديث التسجيل</string>
+
+    <!-- Mois abrégés (badge de date) -->
+    <string-array name="mois_courts">
+        <item>جانفي</item>
+        <item>فيفري</item>
+        <item>مارس</item>
+        <item>أفريل</item>
+        <item>ماي</item>
+        <item>جوان</item>
+        <item>جويلية</item>
+        <item>أوت</item>
+        <item>سبتمبر</item>
+        <item>أكتوبر</item>
+        <item>نوفمبر</item>
+        <item>ديسمبر</item>
+    </string-array>
+</resources>

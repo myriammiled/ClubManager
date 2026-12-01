@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaire">#4F46E5</color>
+    <color name="primaire_fonce">#3730A3</color>
+    <color name="primaire_clair">#EEF0FF</color>
+    <color name="accent">#F59E0B</color>
+    <color name="fond">#F6F7FB</color>
+    <color name="champ">#FAFBFF</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="blanc_transparent">#33FFFFFF</color>
+    <color name="blanc_texte_secondaire">#E6FFFFFF</color>
+    <color name="texte">#1E1B3A</color>
+    <color name="texte_secondaire">#6B7280</color>
+    <color name="bordure">#E6E8F2</color>
+
+    <color name="progression_vide">#E9EBF5</color>
+    <color name="icone_vide">#C7CBE0</color>
+    <color name="rouge_clair">#FEECEC</color>
+
+    <color name="statut_attente">#F59E0B</color>
+    <color name="statut_confirmee">#16A34A</color>
+    <color name="statut_refusee">#DC2626</color>
+</resources>

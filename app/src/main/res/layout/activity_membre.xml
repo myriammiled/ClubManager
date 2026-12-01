@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Interface 2 : Espace membre -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primaire"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/fond"
+        android:orientation="vertical">
+
+        <!-- En-tête : photo de profil + salutation + aide + déconnexion -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/fond_entete"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingTop="14dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="50dp">
+
+            <!-- Touchez la photo : appareil photo (Intent implicite AVEC réponse) -->
+            <ImageView
+                android:id="@+id/img_avatar"
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:background="@drawable/fond_avatar"
+                android:contentDescription="@string/desc_photo"
+                android:padding="12dp"
+                android:src="@drawable/ic_avatar" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bonjour"
+                    android:textColor="@color/blanc_texte_secondaire"
+                    android:textSize="@dimen/taille_petit" />
+
+                <TextView
+                    android:id="@+id/txt_bienvenue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textColor="@color/blanc"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/astuce_photo"
+                    android:textColor="@color/blanc_texte_secondaire"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <!-- Écouteurs implicites : android:onClick -->
+            <ImageButton
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/fond_bouton_icone"
+                android:contentDescription="@string/bn_manuel"
+                android:onClick="ouvrirGuide"
+                android:src="@drawable/ic_aide" />
+
+            <ImageButton
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/fond_bouton_icone"
+                android:contentDescription="@string/desc_deconnexion"
+                android:onClick="deconnecter"
+                android:src="@drawable/ic_deconnexion" />
+        </LinearLayout>
+
+        <!-- Onglets : Événements / Mes inscriptions (chevauchent l'en-tête) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="-30dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/fond_onglets"
+            android:elevation="4dp"
+            android:orientation="horizontal"
+            android:padding="5dp">
+
+            <Button
+                android:id="@+id/bn_onglet_evenements"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:background="@drawable/fond_segment_actif"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:stateListAnimator="@null"
+                android:text="@string/onglet_evenements"
+                android:textAllCaps="false"
+                android:textColor="@color/blanc"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/bn_onglet_inscriptions"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:stateListAnimator="@null"
+                android:textAllCaps="false"
+                android:textColor="@color/primaire"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_consigne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/texte_secondaire"
+            android:textSize="@dimen/taille_petit" />
+
+        <!-- Liste (remplie avec un SimpleCursorAdapter) -->
+        <ListView
+            android:id="@+id/list_membre"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="10dp"
+            android:paddingStart="16dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="16dp" />
+
+        <!-- Affiché automatiquement quand la liste est vide (setEmptyView) -->
+        <TextView
+            android:id="@+id/txt_liste_vide"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:drawableTop="@drawable/ic_evenement_grand"
+            android:drawablePadding="12dp"
+            android:gravity="center"
+            android:padding="32dp"
+            android:text="@string/liste_vide_membre"
+            android:textColor="@color/texte_secondaire"
+            android:textSize="15sp" />
+    </LinearLayout>
+</LinearLayout>
